@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBBI · Bureau of Bots for Benchmarking Intelligence</title>
+<meta name="description" content="Three machine referees read every new arXiv cs.AI paper, blind to its authors, and rank them each month.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#/" aria-label="BBBI home">
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="seal-ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+        <circle cx="60" cy="60" r="57" class="seal-line"/>
+        <circle cx="60" cy="60" r="34" class="seal-line"/>
+        <text class="seal-ring-text"><textPath href="#seal-ring" startOffset="0">BUREAU OF BOTS · BENCHMARKING INTELLIGENCE ·</textPath></text>
+        <text x="60" y="64" text-anchor="middle" class="seal-mid">BBBI</text>
+        <text x="60" y="78" text-anchor="middle" class="seal-small">EST. 2026</text>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-kicker">Bureau of Bots for Benchmarking Intelligence</span>
+        <span class="brand-name">BBBI</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="board">Monthly docket</a>
+      <a href="#/days" data-nav="day">Daily intake</a>
+      <a href="#/about" data-nav="about">Procedure</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <p class="notice">Opening the files…</p>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>BBBI is an automated reading list, not peer review. Every verdict on this site was written by a language model that saw only a title and an abstract.</p>
+    <p id="generated"></p>
+  </div>
+</footer>
+<noscript><p class="wrap notice">This page needs JavaScript to read its data files.</p></noscript>
+</body>
+</html>
